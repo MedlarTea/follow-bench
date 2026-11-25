@@ -1,5 +1,10 @@
 # Follow-Bench
 
+> <b>Follow-Bench: A Unified Motion Planning Benchmark for Socially-Aware Robot Person Following</b> <br>
+> Hanjing Ye, Weixi Situ, Jianwei Peng, Yu Zhan, Bingyi Xia, Kuanqi Cai and Hong Zhang <br>
+> 2026 IEEE Transactions on Automation Science and Engineering (T-ASE)<br>
+> [<u>site</u>](https://follow-bench.github.io/), [<u>paper</u>](https://arxiv.org/abs/2509.10796)
+
 `follow-bench` ships two Python packages:
 
 - **`socialRPF/`** — the planner / benchmark code
@@ -187,6 +192,7 @@ table above).
 - Add `keep_trail_length`, `keep_traj_length`, `show_trajectory`, and `show_trail` to the `plot{}` section of your YAML file:
   ```yaml
   plot: {show_trajectory: true, show_goal: true, show_trail: true, keep_trail_length: 10, keep_traj_length: 10}
+  ```
 
 - The pre-generated scenarios under `socialRPF/dynamic_scenarios/config/` and `socialRPF/layout_scenarios/config/` already include this `plot{}` block, so the trail/trajectory rendering works out of the box for any planner that uses them.
 
@@ -206,3 +212,19 @@ This benchmark is built on top of two MIT-licensed open-source projects by
 
 We gratefully thank the authors of both projects. Per-component provenance
 is documented in [`socialRPF/NOTICE.md`](socialRPF/NOTICE.md).
+
+## Citation
+
+If you find Follow-Bench useful in your research, please cite our paper:
+
+```bibtex
+@misc{ye2025followbench,
+  title={Follow-Bench: A Unified Motion Planning Benchmark for Socially-Aware Robot Person Following},
+  author={Hanjing Ye and Weixi Situ and Jianwei Peng and Yu Zhan and Bingyi Xia and Kuanqi Cai and Hong Zhang},
+  year={2025},
+  eprint={2509.10796},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2509.10796}
+}
+```
