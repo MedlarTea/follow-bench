@@ -218,13 +218,12 @@ is documented in [`socialRPF/NOTICE.md`](socialRPF/NOTICE.md).
 If you find Follow-Bench useful in your research, please cite our paper:
 
 ```bibtex
-@misc{ye2025followbench,
-  title={Follow-Bench: A Unified Motion Planning Benchmark for Socially-Aware Robot Person Following},
-  author={Hanjing Ye and Weixi Situ and Jianwei Peng and Yu Zhan and Bingyi Xia and Kuanqi Cai and Hong Zhang},
-  year={2025},
-  eprint={2509.10796},
-  archivePrefix={arXiv},
-  primaryClass={cs.RO},
-  url={https://arxiv.org/abs/2509.10796}
+@article{ye2026followbench,
+  title   = {{Follow-Bench}: A Unified Motion Planning Benchmark for Socially-Aware Robot Person Following},
+  author  = {Ye, Hanjing and Situ, Weixi and Peng, Jianwei and Zhan, Yu and Xia, Bingyi and Cai, Kuanqi and Zhang, Hong},
+  journal = {IEEE Transactions on Automation Science and Engineering},
+  year    = {2026},
+  doi     = {10.1109/TASE.2026.3757588},
+  url     = {https://doi.org/10.1109/TASE.2026.3757588}
 }
 ```
